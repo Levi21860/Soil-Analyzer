@@ -7,7 +7,7 @@ html{
 }
 @font-face {
   font-family: 'Ambit';
-  src: url(../assets/fonts/ambit-sans-font-family/Ambit/Ambit-SemiBold.woff2) format('truetype');
+  src: url(./assets/fonts/ambit-sans-font-family/Ambit/Ambit-SemiBold.woff2) format('truetype');
   font-weight: normal;
   font-style: normal;
 }
